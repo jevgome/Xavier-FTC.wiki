@@ -8,5 +8,10 @@ Hi, I guess I'll start by saying that if you _are_ using this as a tutorial, som
 
 When I first started learning how to program, I was told to work on Codecademy Java lessons. Afterwords, I worked on CodingBat lessons to strengthen/relearn Java after I stopped for a bit. Highly recommend those two, though if there is a better way of learning java, let me know.
 
+[CodeCademy](https://www.codecademy.com/) - Create an account, start the "Learn Java" Course. To start off, you don't need to go past "String Methods" to make basic FTC OpModes.
 
+[CodingBat](https://codingbat.com/java) - Good java exercises to learn java in general, not specifically FTC.
+
+
+#Next: Setting Up Software.
 
