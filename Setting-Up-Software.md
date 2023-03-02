@@ -32,3 +32,6 @@ Cons:
 ## Which Should You Use?
 It entirely depends on what you prefer and what your level of programming is. Either way, I recommend still downloading Android Studio and the other required downloads (that will be listed below) so that you are ready to switch if you need access to its benefits. If you are just starting to code, you could use Android Studio to write your code and use the auto-fill to make it easier, maybe run it through the virtual sim if you can (more on that later), then just copy and paste the code into OnBot to build it into the robot. I highly recommend doing this to start.
 
+# Downloads for Android Studio
+To download Android Studio, go [here](https://developer.android.com/studio) and follow the instructions to download it.
+![image](https://user-images.githubusercontent.com/80542121/222464039-0ea265b6-f400-40e6-9324-f60c20e212c4.png)
