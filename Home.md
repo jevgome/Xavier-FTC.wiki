@@ -1,7 +1,7 @@
 Welcome to the Phoenix wiki!
 I'll try to put the original version for my programming lesson thing here and see what happens
 
-[Basic Java](https://github.com/jevgome/Phoenix/wiki/1.-Basic-Java)
+[Introduction](https://github.com/jevgome/Phoenix/wiki/1.-Introduction)
 
 [Setting Up Software](https://github.com/jevgome/Phoenix/wiki/2.-Setting-Up-Software)
 
