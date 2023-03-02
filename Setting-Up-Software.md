@@ -69,18 +69,22 @@ _For every thing in this section, do the same thing for the Virtual Simulator if
 
 _This is an example of where to put it. As long as it's in the Windows(C:) folder, you can put it wherever you want. I'm not sure about Mac._
 
-3. Once you've done that, open up Android Studio and press "Open".
+## Setting up the JDK (I think you only need to do this once)
 
-4. Find the file that you downloaded.
+Once you've done that, open up Android Studio and press "Open".
 
-5. Once it opens, click "File" on the top left. Then "Project Structure -> SDK Location," and click the blue link at the bottom.
+1. Find the file that you downloaded.
+
+2. Once it opens, click "File" on the top left. Then "Project Structure -> SDK Location," and click the blue link at the bottom.
 
 ![image](https://user-images.githubusercontent.com/80542121/222517303-b0cc82dc-7f8a-4f07-8de9-6d67645eaf4d.png)
 
-6. Click the dropdown box next to "Gradle JDK".
+3. Click the dropdown box next to "Gradle JDK".
 
-7. Click "Download JDK"
+4. Click "Download JDK"
 
-8. Just press "Download". It should download version 19 (Note: I actually don't know which version is needed, so if it doesn't work, try version 1.8 or 11)
+5. Just press "Download". It should download version 19 (Note: I actually don't know which version is needed, so if it doesn't work, try version 1.8 or 11)
 
-9. Press OK for everything.
+6. Press OK for everything.
+
+As long as there are no errors, you should be all set to start coding!
