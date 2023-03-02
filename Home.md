@@ -3,7 +3,7 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [Basic Java](https://github.com/jevgome/Phoenix/wiki/Basic-Java)
 
-Setting Up Software
+[Setting Up Software](https://github.com/jevgome/Phoenix/wiki/Setting-Up-Software)
 
 FTC LinearOpMode
 
