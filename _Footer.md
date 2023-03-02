@@ -10,3 +10,5 @@ Introduction
 Android Studio or OnBot
 
 [Android Studio](https://developer.android.com/studio)
+
+[FTC Robot Controller](https://github.com/FIRST-Tech-Challenge/FtcRobotController)
