@@ -1,5 +1,5 @@
-### Resources
-Introduction
+## Resources
+### Introduction
 
 [CodeCademy](https://www.codecademy.com/)
 
@@ -7,7 +7,7 @@ Introduction
 
 
 
-Android Studio or OnBot
+### Android Studio or OnBot
 
 [Android Studio](https://developer.android.com/studio)
 
