@@ -80,3 +80,7 @@ _This is an example of where to put it. As long as it's in the Windows(C:) folde
 6. Click the dropdown box next to "Gradle JDK".
 
 7. Click "Download JDK"
+
+8. Just press "Download". It should download version 19 (Note: I actually don't know which version is needed, so if it doesn't work, try version 1.8 or 11)
+
+9. Press OK for everything.
