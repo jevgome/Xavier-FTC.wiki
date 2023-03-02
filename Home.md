@@ -5,9 +5,9 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [Setting Up Software](https://github.com/jevgome/Phoenix/wiki/Setting-Up-Software)
 
-FTC LinearOpMode
+[FTC LinearOpMode](https://github.com/jevgome/Phoenix/wiki/FTC-LinearOpMode)
 
-Basic Tele
+[Basic TeleOp](https://github.com/jevgome/Phoenix/wiki/Basic-TeleOp)
 
 Basic Autonomous
 
