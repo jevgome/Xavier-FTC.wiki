@@ -43,6 +43,9 @@ To download Android Studio, go [here](https://developer.android.com/studio) and 
 You also need to download the [FTC Robot Controller](https://github.com/FIRST-Tech-Challenge/FtcRobotController). This is where you store your code on Android Studio. I will go over how to do that on the next page.
 
 Once you are at the website, you can download the .zip file.
-![image](https://user-images.githubusercontent.com/80542121/222478820-f1123abb-c02e-43de-ba62-1dc1533853f9.png)
+![image](https://user-images.githubusercontent.com/80542121/222479728-084eea56-8cb3-4c9c-a378-5570d754b048.png)
+
+
+
 
 
