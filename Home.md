@@ -1,15 +1,15 @@
 Welcome to the Phoenix wiki!
 I'll try to put the original version for my programming lesson thing here and see what happens
 
-[Basic Java](https://github.com/jevgome/Phoenix/wiki/Basic-Java)
+[Basic Java](https://github.com/jevgome/Phoenix/wiki/1.-Basic-Java)
 
-[Setting Up Software](https://github.com/jevgome/Phoenix/wiki/Setting-Up-Software)
+[Setting Up Software](https://github.com/jevgome/Phoenix/wiki/2.-Setting-Up-Software)
 
-[FTC LinearOpMode](https://github.com/jevgome/Phoenix/wiki/FTC-LinearOpMode)
+[FTC LinearOpMode](https://github.com/jevgome/Phoenix/wiki/3.-FTC-LinearOpMode)
 
-[Basic TeleOp](https://github.com/jevgome/Phoenix/wiki/Basic-TeleOp)
+[Basic TeleOp](https://github.com/jevgome/Phoenix/wiki/4.-Basic-TeleOp)
 
-Basic Autonomous
+[Basic Autonomous](https://github.com/jevgome/Phoenix/wiki/5.-Basic-Autonomous)
 
 OpenCV
 
