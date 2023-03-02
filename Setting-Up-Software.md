@@ -62,3 +62,21 @@ _For every thing in this section, do the same thing for the Virtual Simulator if
 ![image](https://user-images.githubusercontent.com/80542121/222485745-917b670d-0dba-46e5-ad5b-dd1b6eb76e20.png)
 
 2. Cut the new folder and paste it into a folder you can find. For windows, put it in one of the "C://" folders.
+
+![image](https://user-images.githubusercontent.com/80542121/222512075-e123fd1f-fc9c-4f59-9e1a-79153cba4e0c.png)
+
+![image](https://user-images.githubusercontent.com/80542121/222512933-21cc679d-9a6e-4420-99e5-0f0212583b4d.png)
+
+_This is an example of where to put it. As long as it's in the Windows(C:) folder, you can put it wherever you want. I'm not sure about Mac._
+
+3. Once you've done that, open up Android Studio and press "Open".
+
+4. Find the file that you downloaded.
+
+5. Once it opens, click "File" on the top left. Then "Project Structure -> SDK Location," and click the blue link at the bottom.
+
+![image](https://user-images.githubusercontent.com/80542121/222517303-b0cc82dc-7f8a-4f07-8de9-6d67645eaf4d.png)
+
+6. Click the dropdown box next to "Gradle JDK".
+
+7. Click "Download JDK"
