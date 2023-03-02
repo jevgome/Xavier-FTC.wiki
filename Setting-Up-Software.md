@@ -45,7 +45,20 @@ You also need to download the [FTC Robot Controller](https://github.com/FIRST-Te
 Once you are at the website, you can download the .zip file.
 ![image](https://user-images.githubusercontent.com/80542121/222479728-084eea56-8cb3-4c9c-a378-5570d754b048.png)
 
+## Virtual Simulator (Optional, but recommended for beginners)
 
+You can also download the [Virtual Simulator](https://github.com/Beta8397/virtual_robot). It is a 2D simulator that you can use to test code before you put it onto the robot. Most of the virtual robots only have the drive wheels, so if you are learning how to program driving or autonomous driving, this would be good for you. If you want to do some practice exercises, I'll have them on a different page. Use the Virtual Simulator for that.
 
+# Setting Up Android Studio
 
+## Setting up the Robot Controller (and Virtual Simulator)
 
+_For every thing in this section, do the same thing for the Virtual Simulator if you are using it._
+
+1. Go to where you downloaded the .zip files. They should be in the "Downloads folder." Extract it.
+
+![image](https://user-images.githubusercontent.com/80542121/222485401-0b610b5b-6550-4dfa-9732-62701200b118.png)
+
+![image](https://user-images.githubusercontent.com/80542121/222485745-917b670d-0dba-46e5-ad5b-dd1b6eb76e20.png)
+
+2. Cut the new folder and paste it into a folder you can find. For windows, put it in one of the "C://" folders.
