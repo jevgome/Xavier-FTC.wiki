@@ -13,6 +13,9 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [Sensors](https://github.com/jevgome/Phoenix/wiki/6.-Sensors)
 
+[The Robot](https://github.com/jevgome/Phoenix/wiki/7.-The-Robot)
+
+
 OpenCV
 
 RoadRunner
