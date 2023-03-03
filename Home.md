@@ -11,6 +11,8 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [Basic Autonomous](https://github.com/jevgome/Phoenix/wiki/5.-Basic-Autonomous)
 
+[Sensors](https://github.com/jevgome/Phoenix/wiki/6.-Sensors)
+
 OpenCV
 
 RoadRunner
