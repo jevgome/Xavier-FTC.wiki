@@ -7,7 +7,7 @@
 
 
 
-### Android Studio or OnBot
+### Setting Up Software
 
 [Android Studio](https://developer.android.com/studio)
 
