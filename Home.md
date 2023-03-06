@@ -17,10 +17,6 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [8. OpenCV](https://github.com/jevgome/Phoenix/wiki/8.-OpenCV)
 
-
-
-OpenCV
-
 RoadRunner
 
 
