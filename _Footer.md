@@ -20,3 +20,17 @@
 ### Basic TeleOp
 
 [Method Library](https://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
+
+### OpenCV
+
+[(Easy)OpenCV Setup](https://github.com/OpenFTC/EasyOpenCV)
+
+[OpenCV Simulator](https://deltacv.gitbook.io/eocv-sim/basics/downloading-eocv-sim)
+
+### RoadRunner
+
+[RoadRunner Download](https://github.com/acmerobotics/road-runner-quickstart)
+
+[MeepMeep Download/installation](https://github.com/NoahBres/MeepMeep)
+
+[LearnRoadRunner](https://learnroadrunner.com/)
