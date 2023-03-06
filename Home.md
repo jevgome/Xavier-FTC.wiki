@@ -15,9 +15,9 @@ I'll try to put the original version for my programming lesson thing here and se
 
 [7. The Robot](https://github.com/jevgome/Phoenix/wiki/7.-The-Robot)
 
-[8. OpenCV](https://github.com/jevgome/Phoenix/wiki/8.-OpenCV)
+[8. OpenCV (WIP)](https://github.com/jevgome/Phoenix/wiki/8.-OpenCV-(WIP)
 
-[9. RoadRunner](https://github.com/jevgome/Phoenix/wiki/9.-RoadRunner)
+[9. RoadRunner (WIP)](https://github.com/jevgome/Phoenix/wiki/9.-RoadRunner-(WIP)
 
 
 
