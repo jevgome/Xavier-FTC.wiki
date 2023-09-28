@@ -23,7 +23,9 @@
 
 ### Vision
 
-[FTC ML Toolchain](https://ftc-docs.firstinspires.org/en/latest/ftc_ml/index.html)
+[FTC ML Documentation](https://ftc-docs.firstinspires.org/en/latest/ftc_ml/index.html)
+
+[FTC ML ToolChain](https://ftc-ml.firstinspires.org/)
 
 [(Easy)OpenCV Setup](https://github.com/OpenFTC/EasyOpenCV)
 
