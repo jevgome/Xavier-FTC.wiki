@@ -1,11 +1,11 @@
-## Resources
-### Introduction
+# Resources
+## Introduction
 
 [CodeCademy](https://www.codecademy.com/)
 
 [CodingBat](https://codingbat.com/java)
 
-### Setting Up Software
+## Setting Up Software
 
 [Android Studio](https://developer.android.com/studio)
 
@@ -17,11 +17,11 @@
 
 [Virtual Simulator](https://github.com/Beta8397/virtual_robot)
 
-### Basic TeleOp
+## Basic TeleOp
 
 [Method Library](https://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
 
-### Vision
+## Vision
 
 [FTC ML Documentation](https://ftc-docs.firstinspires.org/en/latest/ftc_ml/index.html)
 
@@ -33,7 +33,7 @@
 
 [PowerPlay Color Detection example](https://github.com/KookyBotz/PowerPlaySleeveDetection)
 
-### RoadRunner
+## RoadRunner
 
 [RoadRunner Download](https://github.com/acmerobotics/road-runner-quickstart)
 
@@ -43,7 +43,7 @@
 
 [Dead Wheels Examples](https://gm0.org/en/latest/docs/common-mechanisms/dead-wheels.html)
 
-### Other Resources
+## Other Resources
 
 [Previous Xavier Code](https://github.com/FullMetalFalcons)
 
