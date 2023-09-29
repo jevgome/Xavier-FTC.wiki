@@ -5,8 +5,6 @@
 
 [CodingBat](https://codingbat.com/java)
 
-
-
 ### Setting Up Software
 
 [Android Studio](https://developer.android.com/studio)
@@ -14,6 +12,8 @@
 [OnBot](http://192.168.43.1:8080/)
 
 [FTC Robot Controller](https://github.com/FIRST-Tech-Challenge/FtcRobotController)
+
+[Java Download](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html)
 
 [Virtual Simulator](https://github.com/Beta8397/virtual_robot)
 
@@ -31,6 +31,8 @@
 
 [OpenCV Simulator](https://deltacv.gitbook.io/eocv-sim/basics/downloading-eocv-sim)
 
+[PowerPlay Color Detection example](https://github.com/KookyBotz/PowerPlaySleeveDetection)
+
 ### RoadRunner
 
 [RoadRunner Download](https://github.com/acmerobotics/road-runner-quickstart)
@@ -40,3 +42,19 @@
 [LearnRoadRunner](https://learnroadrunner.com/)
 
 [Dead Wheels Examples](https://gm0.org/en/latest/docs/common-mechanisms/dead-wheels.html)
+
+### Other Resources
+
+[Previous Xavier Code](https://github.com/FullMetalFalcons)
+
+[Learn FTC PDF](https://github.com/alan412/LearnJavaForFTC/raw/master/LearnJavaForFTC.pdf)
+
+[StemRobotics Course](https://stemrobotics.cs.pdx.edu/node/4577%3Froot=4196.html)
+
+[StemPump Course](https://stempump.org/course/ftc-programming)
+
+[First Android Studio PDF](https://www.firstinspires.org/sites/default/files/uploads/resource_library/ftc/android-studio-guide.pdf)
+
+[3D Virtual Simulator](https://ftcsim.org/ftcsim/)
+
+[Tarpon Robotics Youtube Channel](https://youtube.com/@FTC6451)
