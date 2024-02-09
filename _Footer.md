@@ -17,7 +17,7 @@
 
 [Virtual Simulator](https://github.com/Beta8397/virtual_robot)
 
-### Sample FTC-Robot-Controllers
+### Sample FTC-RobotControllers
 
 [Phoenix 2022](https://github.com/jevgome/Phoenix-2022)
 
