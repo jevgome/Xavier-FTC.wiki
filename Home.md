@@ -1,6 +1,6 @@
 Welcome to the Xavier Robotics software wiki!
 
-_It was originally written by Jeth (in the 1st person) as a documentation of his programming knowledge, and now other team members are working to expand it into an extensive software information page for new members. As this whole wiki is still a work in progress, please let us know about sections that are confusing or lacking information so we can improve them_
+It was originally written by Jeth (in the 1st person) as a documentation of his programming knowledge, and now other team members are working to expand it into an extensive software information page for new members. As this whole wiki is still a work in progress, please let us know about sections that are confusing or lacking information so we can improve them
 
 I'll try to put the original version for my programming lesson thing here and see what happens
 
