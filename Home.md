@@ -1,4 +1,4 @@
-Welcome to the Phoenix wiki!
+Welcome to the Xavier Robotics software information page!
 I'll try to put the original version for my programming lesson thing here and see what happens
 
 [1. Introduction](https://github.com/jevgome/Phoenix/wiki/1.-Introduction)
