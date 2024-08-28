@@ -1,8 +1,6 @@
-Welcome to the Xavier Robotics software wiki!
+Welcome to the Xavier Robotics software wiki
 
-_As a note: many of its sections are written in 1st person. Most came from Jeth, who initially wrote this wiki on his own. Since then, other members have added their own knowledge and findings in hopes of making this a detailed guide for new members who are learning software. Please treat this wiki as a work in progress and let us know about any sections that are confusing or need more information so that we can improve them._
-
-I'll try to put the original version for my programming lesson thing here and see what happens
+Many of its sections are written in 1st person. Most came from Jeth, who initially wrote this wiki on his own. Since then, other members have added their own knowledge and findings in hopes of making this a detailed guide for new members who are learning software. Please treat this wiki as a work in progress and let us know about any sections that are confusing or need more information so that we can improve them.
 
 [1. Introduction](https://github.com/jevgome/Phoenix/wiki/1.-Introduction)
 
