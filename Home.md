@@ -1,4 +1,6 @@
-Welcome to the Xavier Robotics software information page!
+Welcome to the Xavier Robotics software page!
+It was originally written by Jeth (in the 1st person) as a documentation of his programming knowledge, and now other team members are working to expand it into a software information page for new members
+
 I'll try to put the original version for my programming lesson thing here and see what happens
 
 [1. Introduction](https://github.com/jevgome/Phoenix/wiki/1.-Introduction)
